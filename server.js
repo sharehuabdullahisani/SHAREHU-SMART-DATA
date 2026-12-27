@@ -1,3 +1,4 @@
+
 const express = require("express");
 const app = express();
 
@@ -20,9 +21,9 @@ app.get("/data/plans", async (req, res) => {
       });
     }
 
-    const response = await fetch(${BASE_URL}/data/plans, {
+    const response = await fetch(`${BASE_URL}/data/plans`, {
       headers: {
-        Authorization: Bearer ${apiKey},
+        Authorization: `Bearer ${apiKey}`,
         Accept: "application/json"
       }
     });
@@ -39,5 +40,5 @@ app.get("/data/plans", async (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(Server running on port ${PORT});
+  console.log(`Server running on port ${PORT}`);
 });
