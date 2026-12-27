@@ -1,0 +1,12 @@
+{
+  "name": "sharehu-smart-data",
+  "version": "1.0.0",
+  "description": "Sharehu Smart Data VTU platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
